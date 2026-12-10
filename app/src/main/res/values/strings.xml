@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Minhas Finanças</string>
+
+    <!-- Geral -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Salvar</string>
+    <string name="delete">Excluir</string>
+    <string name="undo">Desfazer</string>
+    <string name="generate">Gerar</string>
+    <string name="expenses">Despesas</string>
+    <string name="incomes">Receitas</string>
+    <string name="color">Cor</string>
+    <string name="previous_month">Mês anterior</string>
+    <string name="next_month">Próximo mês</string>
+
+    <!-- Tela principal -->
+    <string name="month_balance">Saldo do mês</string>
+    <string name="accumulated_balance">Saldo acumulado: %1$s</string>
+    <string name="filter_all">Todas</string>
+    <string name="new_transaction">Nova transação</string>
+    <string name="empty_transactions">Nenhuma transação neste mês.\nToque em \"Nova transação\" para começar.</string>
+    <string name="empty_search">Nenhuma transação encontrada para a busca.</string>
+    <string name="search_hint">Buscar descrição ou categoria</string>
+    <string name="menu_search">Buscar</string>
+    <string name="menu_reports">Relatórios</string>
+    <string name="menu_categories">Categorias</string>
+    <string name="menu_quotes">Cotações de moedas</string>
+    <string name="menu_sample">Gerar dados de exemplo</string>
+    <string name="menu_clear">Apagar todas as transações</string>
+    <string name="menu_about">Sobre</string>
+    <string name="about_message">Aplicativo de finanças pessoais desenvolvido em Java no Android Studio.\n\n• Banco de dados local SQLite (CRUD)\n• Interface Material Design 3\n• Relatórios com gráficos\n• Cotações via API externa (AwesomeAPI)\n\nTrabalho Final – Desenvolvimento para Dispositivos Móveis.</string>
+    <string name="sample_title">Gerar dados de exemplo</string>
+    <string name="sample_message">Serão criadas transações de exemplo (salário, aluguel, mercado, contas…) dos últimos 6 meses. Deseja continuar?</string>
+    <string name="sample_generated">%1$d transações de exemplo criadas</string>
+    <string name="clear_title">Apagar todas as transações</string>
+    <string name="clear_message">Todas as transações serão excluídas permanentemente. As categorias serão mantidas. Deseja continuar?</string>
+    <string name="clear_done">%1$d transações excluídas</string>
+
+    <!-- Formulário -->
+    <string name="edit_transaction">Editar transação</string>
+    <string name="type_expense">Despesa</string>
+    <string name="type_income">Receita</string>
+    <string name="hint_description">Descrição</string>
+    <string name="hint_amount">Valor</string>
+    <string name="hint_category">Categoria</string>
+    <string name="hint_date">Data</string>
+    <string name="hint_note">Observação (opcional)</string>
+    <string name="choose_date">Escolher data</string>
+    <string name="transaction_saved">Transação cadastrada!</string>
+    <string name="transaction_updated">Transação atualizada!</string>
+    <string name="transaction_deleted">Transação excluída</string>
+    <string name="delete_transaction_title">Excluir transação</string>
+    <string name="delete_transaction_message">Deseja realmente excluir \"%1$s\"?</string>
+
+    <!-- Validações e erros -->
+    <string name="error_required">Campo obrigatório</string>
+    <string name="error_description_short">Digite pelo menos 2 caracteres</string>
+    <string name="error_amount_invalid">Valor inválido. Exemplo: 150,90</string>
+    <string name="error_amount_zero">O valor deve ser maior que zero</string>
+    <string name="error_amount_too_big">Valor muito alto</string>
+    <string name="error_category">Selecione uma categoria</string>
+    <string name="error_fix_fields">Corrija os campos destacados</string>
+    <string name="error_load">Erro ao carregar os dados</string>
+    <string name="error_save">Erro ao salvar. Tente novamente.</string>
+    <string name="error_delete">Erro ao excluir. Tente novamente.</string>
+    <string name="error_generic">Ocorreu um erro inesperado</string>
+    <string name="error_not_found">Transação não encontrada</string>
+
+    <!-- Relatórios -->
+    <string name="report_title">Relatórios</string>
+    <string name="month_summary">Resumo do mês</string>
+    <string name="balance">Saldo</string>
+    <string name="savings_rate">Taxa de economia</string>
+    <string name="expenses_by_category">Despesas por categoria</string>
+    <string name="total_expenses">total de despesas</string>
+    <string name="no_expenses">Sem despesas neste mês</string>
+    <string name="last_six_months">Receitas x Despesas (últimos 6 meses)</string>
+    <string name="share_report">Compartilhar relatório</string>
+    <string name="share_report_header">Relatório financeiro – %1$s</string>
+
+    <!-- Categorias -->
+    <string name="categories_title">Categorias</string>
+    <string name="new_category">Nova categoria</string>
+    <string name="edit_category">Editar categoria</string>
+    <string name="hint_category_name">Nome da categoria</string>
+    <string name="category_usage">%1$d transação(ões)</string>
+    <string name="category_saved">Categoria criada!</string>
+    <string name="category_updated">Categoria atualizada!</string>
+    <string name="category_deleted">Categoria excluída</string>
+    <string name="delete_category">Excluir categoria</string>
+    <string name="delete_category_title">Excluir categoria</string>
+    <string name="delete_category_message">Deseja excluir a categoria \"%1$s\"?</string>
+    <string name="category_in_use_title">Categoria em uso</string>
+    <string name="category_in_use_message">A categoria \"%1$s\" possui %2$d transação(ões) e não pode ser excluída. Altere ou exclua essas transações primeiro.</string>
+    <string name="error_category_name">Digite um nome com pelo menos 2 caracteres</string>
+    <string name="error_category_exists">Já existe uma categoria com esse nome</string>
+    <string name="empty_categories">Nenhuma categoria cadastrada</string>
+
+    <!-- Cotações -->
+    <string name="quotes_title">Cotações de moedas</string>
+    <string name="quotes_source">Cotações em tempo real fornecidas pela AwesomeAPI</string>
+    <string name="quote_range">Mín %1$s · Máx %2$s</string>
+    <string name="updated_at">Atualizado em %1$s</string>
+    <string name="retry">Tentar novamente</string>
+    <string name="refresh">Atualizar</string>
+    <string name="converter">Conversor</string>
+    <string name="hint_convert">Valor em reais</string>
+    <string name="convert_hint">Digite um valor em reais para ver a conversão.</string>
+</resources>

@@ -1,0 +1,12 @@
+// Arquivo de build do projeto (nível raiz)
+plugins {
+    id 'com.android.application' version '9.4.1' apply false
+}
+
+// A pasta do projeto fica dentro do OneDrive, que trava os arquivos gerados no build
+// ("Unable to delete directory"). Por isso os arquivos de build vão para a pasta
+// temporária do Windows (C:\Users\<usuario>\AppData\Local\Temp), fora do OneDrive.
+allprojects {
+    layout.buildDirectory.set(new File(System.getProperty("java.io.tmpdir"),
+            "FinancasPessoais-build/" + project.name))
+}

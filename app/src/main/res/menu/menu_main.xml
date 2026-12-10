@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_search"
+        android:title="@string/menu_search"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="ifRoom|collapseActionView" />
+
+    <item
+        android:id="@+id/action_reports"
+        android:icon="@drawable/ic_chart"
+        android:title="@string/menu_reports"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_categories"
+        android:title="@string/menu_categories"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_quotes"
+        android:title="@string/menu_quotes"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_sample"
+        android:title="@string/menu_sample"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_clear"
+        android:title="@string/menu_clear"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_about"
+        android:title="@string/menu_about"
+        app:showAsAction="never" />
+</menu>
